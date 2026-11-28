@@ -9,6 +9,8 @@ In terms of challenges I had originally chosen a jpg file for the cover image an
 
 Yes I would recommend these tools for both creating steganography files and comparing hashes and using HxD to investigate possible steganography files, as well I will likely use them in my own time outside of schools and projects. Although in a real situation I would not use openstego for anything that could be really investigated as after the project I've realised that it does leave behind signs so on a device with access to multiple people may not be as good.
 
+original image credit: Courtesy Visit Phoenix/dspaz.com 
+
 Process:
 
 For the tool I'm using I decided to use OpenStego for the file hiding as it seemed simple to use. 
