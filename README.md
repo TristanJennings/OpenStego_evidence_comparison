@@ -1,9 +1,12 @@
 Image Steganography Investigation: What Does OpenStego Leave Behind?
 
 For evidence I decided to make my own and using a picture that I found, the evidence is useful as I have been wanting a way to store things like passwords without having them plain text or using password managers as they seem to often be compromised. So learning to hide files in pictures worked as a way to do a forensics investigation on finding images that had files in them but also to be able to make them for my own purposes
+
 For the tools I used for this project I decided to go with OpenStego as it is a simple to use tool for creating simple steganography files, I also had to use things like powershell in order to compare the hashes for the two files for the investigation section as well as HxD for the hex code comparison for the investigation.
+
 For the most part things worked as expected during this project. After creating the evidence the investigation was very interesting to go and find any difference I could between the two files. 
 In terms of challenges I had originally chosen a jpg file for the cover image and that had not worked as well as using a png as the steganography file in OpenStego did not save as a jpg and any way to try and convert the file would would of possible corrupted the data that i was trying to hide making it useless so i went back and did it with PNG’s which OpenStego can save as making the project work much better.
+
 Yes I would recommend these tools for both creating steganography files and comparing hashes and using HxD to investigate possible steganography files, as well I will likely use them in my own time outside of schools and projects. Although in a real situation I would not use openstego for anything that could be really investigated as after the project I've realised that it does leave behind signs so on a device with access to multiple people may not be as good.
 
 Process:
